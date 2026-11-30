@@ -4,30 +4,34 @@ config:
   theme: base
 ---
 flowchart TD
-  R["Sprint 2: Data Engineering, numbers people can trust"]
-  R --> A["1. Why data engineering"]
-  A --> A1["16,000 cases silently left out"]
-  A1 --> A2["Collect, organise and prove the numbers"]
-  R --> B["2. Follow one number"]
-  B --> B1["Sources, raw, staging, analytics"]
-  B1 --> B2["Dashboard card traced to records"]
-  R --> C["3. Toolbox"]
-  C --> C1["Python, Pandas, PostgreSQL, SQL, dbt Core"]
-  C1 --> C2["Airflow, Pytest, GitHub Actions"]
-  C2 --> C3["Metabase, Docker Compose, Git"]
-  R --> D["4. Week 1: Collect and organise"]
-  D --> D1["Load two sources safely"]
-  D1 --> D2["Duplicates removed, reruns safe"]
-  R --> E["5. Week 2: Schedule, test, publish"]
-  E --> E1["Airflow, tests and CI"]
-  E1 --> E2["Metric dictionary and dashboard"]
-  E2 --> E3["Problem statement and PRD approved"]
-  R --> F["6. Five Sprint checks, 24 to 28"]
-  F --> F1["Sources, dbt layers, safe reruns"]
-  F1 --> F2["Quality checks, defined dashboard"]
-  classDef root fill:#f4cccc,stroke:#333333,color:#111111
-  classDef head fill:#c9daf8,stroke:#333333,color:#111111
-  classDef node fill:#fff2cc,stroke:#333333,color:#111111
+  R["Start your Data Engineering journey"]
+  R --> H0["Why data engineering"]
+  H0 --> C00["16,000 results silently dropped"]
+  H0 --> C01["Collect, organise, prove"]
+  H0 --> C02["Count rows in and out"]
+  R --> H1["Follow one number"]
+  H1 --> C10["Dashboard to analytics"]
+  H1 --> C11["Staging to raw to source"]
+  H1 --> C12["Write the wet-day rule"]
+  R --> H2["Your toolbox"]
+  H2 --> C20["Python, Pandas, SQL, PostgreSQL"]
+  H2 --> C21["dbt, Airflow, Pytest, CI"]
+  H2 --> C22["Metabase, Compose, Git"]
+  R --> H3["Week 1: Collect"]
+  H3 --> C30["Load two sources safely"]
+  H3 --> C31["One record per key"]
+  H3 --> C32["Reruns keep totals"]
+  R --> H4["Week 2: Publish"]
+  H4 --> C40["Schedule with Airflow"]
+  H4 --> C41["Tests block bad data"]
+  H4 --> C42["PRD approved by Week 2"]
+  R --> H5["Prove it: checks 24-28"]
+  H5 --> C50["Sources, dbt layers"]
+  H5 --> C51["Safe reruns, quality checks"]
+  H5 --> C52["Dashboard + metric dictionary"]
+  classDef root fill:#f4c7c3,stroke:#1f2937
+  classDef head fill:#b9d6f8,stroke:#1f2937
+  classDef leaf fill:#fbe8a0,stroke:#1f2937
   class R root
-  class A,B,C,D,E,F head
-  class A1,A2,B1,B2,C1,C2,C3,D1,D2,E1,E2,E3,F1,F2 node
+  class H0,H1,H2,H3,H4,H5 head
+  class C00,C01,C02,C10,C11,C12,C20,C21,C22,C30,C31,C32,C40,C41,C42,C50,C51,C52 leaf
