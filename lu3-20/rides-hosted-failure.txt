@@ -1,8 +1,12 @@
-Supplied hosted run: https://github.com/Kalvium-Program/sw-sem6-fixture-ci-rides-starter/actions/runs/47077325346
-Excerpt (ANSI colour removed):
+Source: https://github.com/Kalvium-Program/sw-sem6-fixture-ci-rides-starter/actions/runs/47319437348
+Trigger: workflow_dispatch (manual baseline)
+Job: fixture-checks
 
-fixture-checks	Run Pytest	2026-12-03T09:34:45.8296664Z 2 passed in 0.05s
-fixture-checks	Build and test dbt fixtures	2026-12-03T09:34:49.0100032Z 09:34:49  Failure in test unique_stg_rides_station_id (models/schema.yml)
-fixture-checks	Build and test dbt fixtures	2026-12-03T09:34:49.0102928Z 09:34:49    Got 1 result, configured to fail if != 0
-fixture-checks	Build and test dbt fixtures	2026-12-03T09:34:49.0114764Z 09:34:49  Done. PASS=4 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=5
-fixture-checks	Build and test dbt fixtures	2026-12-03T09:34:49.2540856Z ##[error]Process completed with exit code 1.
+Run Pytest
+2 passed in 0.04s
+
+Build and test dbt fixtures
+^[[0m10:49:41  ^[[31mFailure in test assert_stg_rides_matches_seed (tests/assert_stg_rides_matches_seed.sql)^[[0m
+^[[0m10:49:41  ^[[31mFailure in test unique_stg_rides_station_id (models/schema.yml)^[[0m
+^[[0m10:49:41  Done. PASS=4 WARN=0 ERROR=2 SKIP=0 NO-OP=0 TOTAL=6
+##[error]Process completed with exit code 1.

@@ -1,0 +1,12 @@
+Source: https://github.com/Kalvium-Program/sw-sem6-fixture-ci-weather-starter/actions/runs/47319432255
+Trigger: workflow_dispatch (manual baseline)
+Job: fixture-checks
+
+Run Pytest
+2 passed in 0.01s
+
+Build and test dbt fixtures
+^[[0m10:49:30  ^[[31mFailure in test assert_stg_rain_matches_seed (tests/assert_stg_rain_matches_seed.sql)^[[0m
+^[[0m10:49:30  ^[[31mFailure in test not_null_stg_rain_rain_mm (models/schema.yml)^[[0m
+^[[0m10:49:30  Done. PASS=4 WARN=0 ERROR=2 SKIP=0 NO-OP=0 TOTAL=6
+##[error]Process completed with exit code 1.
