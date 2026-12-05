@@ -1,0 +1,19 @@
+ weather_group | days | total_rides | rides_per_day
+---------------+------+-------------+---------------
+ dry           |    2 |         180 |         90.00
+ wet           |    2 |         120 |         60.00
+(2 rows)
+
+Expanded display is on.
+-[ RECORD 1 ]--------+---------------------
+window_start         | 2026-03-02
+window_end           | 2026-03-06
+requested_days       | 5
+eligible_days        | 4
+wet_days             | 2
+dry_days             | 2
+excluded_partial     | 0
+excluded_trace       | 0
+excluded_light       | 1
+excluded_unknown     | 0
+last_publication_utc | 2026-03-07 16:00 UTC

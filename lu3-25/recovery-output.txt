@@ -1,0 +1,21 @@
+psql:/tmp/sw-s2/m3-L25/run-01/final/assets/recovery-rehearsal.sql:22: NOTICE:  Candidate rejected (22P02): invalid input syntax for type integer: "not-a-count"; replacement rolled back.
+      phase      | report_date | rides |     published_at
+-----------------+-------------+-------+----------------------
+ after rejection | 2026-03-06  |   100 | 2026-03-09 15:00 UTC
+ after rejection | 2026-03-07  |     0 | 2026-03-09 15:00 UTC
+ after rejection | 2026-03-08  |    60 | 2026-03-09 15:00 UTC
+(3 rows)
+
+    phase     | report_date | rides |     published_at
+--------------+-------------+-------+----------------------
+ after repair | 2026-03-06  |   100 | 2026-03-10 15:00 UTC
+ after repair | 2026-03-07  |    12 | 2026-03-10 15:00 UTC
+ after repair | 2026-03-08  |    60 | 2026-03-10 15:00 UTC
+(3 rows)
+
+    phase     | report_date | rides |     published_at
+--------------+-------------+-------+----------------------
+ after replay | 2026-03-06  |   100 | 2026-03-10 15:00 UTC
+ after replay | 2026-03-07  |    12 | 2026-03-10 15:00 UTC
+ after replay | 2026-03-08  |    60 | 2026-03-10 15:00 UTC
+(3 rows)
